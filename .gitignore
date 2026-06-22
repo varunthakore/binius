@@ -14,3 +14,5 @@ CLAUDE.md
 # Samply profile files
 profile.json.gz
 profile.json
+
+*.pdf
